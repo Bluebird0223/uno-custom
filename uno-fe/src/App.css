@@ -1,0 +1,86 @@
+.home,
+.lobby,
+.game {
+  text-align: center;
+  margin: 20px;
+}
+
+.card {
+  width: 80px;
+  height: 120px;
+  border-radius: 10px;
+  border: 2px solid #000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  font-weight: bold;
+  color: #fff;
+  margin: 5px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.red {
+  background: linear-gradient(to bottom, #ff0000, #cc0000);
+}
+
+.green {
+  background: linear-gradient(to bottom, #00ff00, #00cc00);
+}
+
+.blue {
+  background: linear-gradient(to bottom, #0000ff, #0000cc);
+}
+
+.yellow {
+  background: linear-gradient(to bottom, #ffff00, #cccc00);
+}
+
+.black {
+  background: linear-gradient(to bottom, #333, #000);
+}
+
+.players {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+
+.player {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.current {
+  border-color: #f00;
+  font-weight: bold;
+}
+
+.out {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.discard,
+.hand {
+  margin: 20px 0;
+}
+
+.color-chooser button {
+  margin: 5px;
+  padding: 10px;
+  background: #ddd;
+  border: none;
+  cursor: pointer;
+}
+
+.color-chooser button:hover {
+  background: #bbb;
+}
